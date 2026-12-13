@@ -1,9 +1,9 @@
-"""Fridge-light one-liner: leftover, excuse, breakfast scapegoat, and Mom as adjudicator."""
+"""Fridge-light one-liner: six-night log asymmetry, leftover, excuse, breakfast scapegoat, Mom adjudicates."""
 
 import os
 
-SCENE = "3:04 a.m. I caught him eating Mom's last rendang; 'saving it from spoiling,' he whispered. "
-CONSEQUENCE = "He'll blame his sister at breakfast, but Mom watched from the stairs."
+SCENE = "3:04 a.m. Six nights I lit Mom's rendang; 'saving it from spoiling,' he whispered. "
+CONSEQUENCE = "He'll blame his sister at breakfast, but Mom asked who ate the first five."
 ENTRY = SCENE + CONSEQUENCE
 
 
